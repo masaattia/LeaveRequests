@@ -1,0 +1,70 @@
+{
+  "name": "LeaveRequests",
+  "projectId": "0ea31216-e3d3-4b8c-a702-9eea9e5a6576",
+  "description": "Spits 3 - Weekly Task - Week 6 · Weekly Task: Leave Requests",
+  "main": "Main.xaml",
+  "dependencies": {
+    "UiPath.Excel.Activities": "[3.8.1]",
+    "UiPath.Mail.Activities": "[2.13.11]",
+    "UiPath.System.Activities": "[26.12.0]",
+    "UiPath.Testing.Activities": "[26.10.0]",
+    "UiPath.UIAutomation.Activities": "[26.10.11]"
+  },
+  "webServices": [],
+  "entitiesStores": [],
+  "schemaVersion": "4.1",
+  "studioVersion": "27.0.208.0",
+  "projectVersion": "1.0.0",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "supportsPersistence": false,
+    "workflowSerialization": "NewtonsoftJson",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": true,
+    "pipType": "ChildSession"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Process",
+    "libraryOptions": {
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+   "fileInfoCollection": [
+   {
+    "editingStatus": "InProgress",
+    "testCaseId": "7f3c2a91-5b4e-4d8a-9c1f-2e6b8a4d1c35",
+    "dataVariationFilePath": ".variations\\DecideRequestCases.json",
+    "testCaseType": "TestCase",
+    "fileName": "Tests/DecideRequestTestCase.xaml"
+  }
+],
+    "saveToCloud": false
+  },
+  "expressionLanguage": "VisualBasic",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "a49f6070-0547-4ef6-a9ed-1af168f2c041",
+      "input": [],
+      "output": []
+    }
+  ],
+  "isTemplate": false,
+  "templateProjectData": {},
+  "publishData": {},
+  "targetFramework": "Windows",
+  "dotNetVersion": "net10.0"
+}

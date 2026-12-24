@@ -1,0 +1,6 @@
+{
+  "Name": "LeaveRequests",
+  "ProjectType": "Process",
+  "Description": "Spits 3 - Weekly Task - Week 6 · Weekly Task: Leave Requests",
+  "MainFile": "Main.xaml"
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "in_Days": "5",
+    "in_Balance": 21,
+    "in_ExpectedStatus": "Approved",
+    "in_ExpectedNewBalance": 16
+  },
+  {
+    "in_Days": "12",
+    "in_Balance": 12,
+    "in_ExpectedStatus": "Approved",
+    "in_ExpectedNewBalance": 0
+  },
+  {
+    "in_Days": "13",
+    "in_Balance": 12,
+    "in_ExpectedStatus": "Rejected: not enough balance",
+    "in_ExpectedNewBalance": 0
+  },
+  {
+    "in_Days": "",
+    "in_Balance": 18,
+    "in_ExpectedStatus": "Needs fixing: Days is missing",
+    "in_ExpectedNewBalance": 0
+  },
+  {
+    "in_Days": "0",
+    "in_Balance": 9,
+    "in_ExpectedStatus": "Needs fixing: Days is 0",
+    "in_ExpectedNewBalance": 0
+  },
+  {
+    "in_Days": "15",
+    "in_Balance": 12,
+    "in_ExpectedStatus": "Rejected: not enough balance",
+    "in_ExpectedNewBalance": 0
+  }
+]
